@@ -1,0 +1,8 @@
+runpod>=1.7.0
+numpy==1.26.4
+basicsr==1.4.2
+realesrgan==0.3.0
+boto3>=1.35.0
+python-dotenv>=1.0.1
+opencv-python-headless==4.11.0.86
+opencv-python==4.11.0.86
